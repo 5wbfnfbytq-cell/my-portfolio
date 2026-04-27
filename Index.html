@@ -1,0 +1,180 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jit Debnath - Portfolio</title><style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+        transition:0.3s;
+    }
+
+    body{
+        background:#f4f4f4;
+        color:#333;
+    }
+
+    body.dark{
+        background:#121212;
+        color:#f1f1f1;
+    }
+
+    /* Navbar */
+    nav{
+        background:#00b09b;
+        padding:15px;
+        text-align:center;
+        position:sticky;
+        top:0;
+        z-index:1000;
+    }
+
+    nav a{
+        color:white;
+        margin:0 12px;
+        text-decoration:none;
+        font-weight:bold;
+    }
+
+    .toggle-btn{
+        position:absolute;
+        right:15px;
+        top:15px;
+        background:white;
+        color:#00b09b;
+        border:none;
+        padding:6px 10px;
+        border-radius:20px;
+        cursor:pointer;
+    }
+
+    /* Hero */
+    .hero{
+        height:90vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        background:linear-gradient(135deg,#00b09b,#96c93d);
+        color:white;
+        text-align:center;
+    }
+
+    .hero img{
+        width:140px;
+        height:140px;
+        border-radius:50%;
+        border:5px solid white;
+        object-fit:cover;
+        margin-bottom:15px;
+        animation: pop 1s ease;
+    }
+
+    @keyframes pop{
+        from{transform:scale(0);}
+        to{transform:scale(1);}
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    section{
+        padding:50px 20px;
+        max-width:900px;
+        margin:auto;
+    }
+
+    h2{
+        color:#00b09b;
+        margin-bottom:15px;
+        text-align:center;
+    }
+
+    /* Skills */
+    .skills{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+        gap:15px;
+        text-align:center;
+    }
+
+    .skill{
+        background:white;
+        padding:15px;
+        border-radius:10px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    body.dark .skill{
+        background:#1e1e1e;
+    }
+
+    /* Contact */
+    .contact input, .contact textarea{
+        width:100%;
+        padding:10px;
+        margin:8px 0;
+        border:1px solid #ccc;
+        border-radius:5px;
+    }
+
+    .contact button{
+        background:#00b09b;
+        color:white;
+        padding:10px 20px;
+        border:none;
+        border-radius:20px;
+        cursor:pointer;
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        background:#00b09b;
+        color:white;
+        margin-top:20px;
+    }
+</style>
+
+</head>
+<body><nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a><button class="toggle-btn" onclick="toggleDark()">🌙</button>
+
+</nav><div class="hero" id="home">
+    <img src="IMG-20260321-WA0054.jpg" alt="Profile">
+    <h1>Jit Debnath</h1>
+    <p>Student | Web Learner | Tech Enthusiast</p>
+</div><section id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center;">
+        Hello! My name is Jit Debnath. I am 18 years old and a student from Bangladesh.
+        I love learning web development, English, and technology.
+    </p>
+</section><section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">English</div>
+    </div>
+</section><section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button>Send Message</button>
+</section><footer>
+    © 2026 Jit Debnath | All Rights Reserved
+</footer><script>
+function toggleDark(){
+    document.body.classList.toggle('dark');
+}
+</script></body>
+</html>
